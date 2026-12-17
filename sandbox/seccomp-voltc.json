@@ -1,0 +1,35 @@
+{
+  "defaultAction": "SCMP_ACT_ERRNO",
+  "defaultErrnoRet": 1,
+  "architectures": [
+    "SCMP_ARCH_X86_64",
+    "SCMP_ARCH_X86",
+    "SCMP_ARCH_AARCH64"
+  ],
+  "syscalls": [
+    {
+      "names": [
+        "read", "write", "open", "openat", "close", "stat", "fstat", "lstat",
+        "newfstatat", "statx", "poll", "ppoll", "lseek", "mmap", "mprotect",
+        "munmap", "brk", "rt_sigaction", "rt_sigprocmask", "rt_sigreturn",
+        "ioctl", "pread64", "pwrite64", "readv", "writev", "access", "faccessat",
+        "faccessat2", "pipe", "pipe2", "select", "pselect6", "sched_yield",
+        "mremap", "msync", "mincore", "madvise", "dup", "dup2", "dup3",
+        "pause", "nanosleep", "clock_nanosleep", "getitimer", "alarm", "setitimer",
+        "getpid", "getppid", "getuid", "geteuid", "getgid", "getegid",
+        "gettid", "set_tid_address", "set_robust_list", "get_robust_list",
+        "futex", "clone", "clone3", "fork", "vfork", "execve", "execveat",
+        "exit", "exit_group", "wait4", "waitid", "kill", "tkill", "tgkill",
+        "uname", "fcntl", "flock", "fsync", "fdatasync", "truncate", "ftruncate",
+        "getdents", "getdents64", "getcwd", "chdir", "fchdir", "rename",
+        "renameat", "renameat2", "mkdir", "mkdirat", "rmdir", "unlink",
+        "unlinkat", "readlink", "readlinkat", "chmod", "fchmod", "fchmodat",
+        "umask", "gettimeofday", "clock_gettime", "clock_getres", "time",
+        "getrlimit", "setrlimit", "prlimit64", "getrusage", "sysinfo", "times",
+        "arch_prctl", "prctl", "rseq", "getrandom", "sigaltstack", "sched_getaffinity",
+        "sched_setaffinity", "membarrier", "copy_file_range", "splice", "tee"
+      ],
+      "action": "SCMP_ACT_ALLOW"
+    }
+  ]
+}
